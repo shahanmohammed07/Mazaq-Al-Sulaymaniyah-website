@@ -4,4 +4,4 @@ Bilingual (Arabic / English) website for Mazaq Al-Sulaymaniyah — authentic pro
 
 - Single self-contained `index.html` (all images embedded) — works on any static host such as Vercel or GitHub Pages.
 - Splash screen, product catalogue with filters and search, and a WhatsApp order basket.
-- Illustrative product photos are from Wikimedia Commons; credits are listed in the site footer.
+- Product photos are from the shop itself (one illustrative photo from Wikimedia Commons, credited in the footer).
